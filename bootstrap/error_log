@@ -1,0 +1,16 @@
+[13-Jan-2024 20:10:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php on line 14
+[13-Jan-2024 20:16:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php on line 14
+[13-Jan-2024 20:34:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php on line 14
+[13-Jan-2024 20:42:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/eyeconso/v2ray.eyeconsoft.com/bootstrap/app.php on line 14

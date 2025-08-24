@@ -1,0 +1,4 @@
+[21-Jan-2024 17:02:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/eyeconso/v2ray.eyeconsoft.com/database/seeders/DatabaseSeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/eyeconso/v2ray.eyeconsoft.com/database/seeders/DatabaseSeeder.php on line 8
